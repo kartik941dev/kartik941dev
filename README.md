@@ -1,8 +1,7 @@
 # Hi, I'm Kartik Patel
 
 Data Science Student  
-Interested in Machine Learning and Deep Learning  
-Full Stack Developer (HTML, CSS, JavaScript, Node.js)  
+Interested in Python , Machine Learning and Deep Learning  
 Building projects and exploring real-world problems  
 
 ---
@@ -30,14 +29,6 @@ Building projects and exploring real-world problems
 
 ---
 
-## Projects
-- Regional Growth Insights (Power BI)  
-  Data analysis project using business dataset  
-
-- Full Stack projects coming soon...
-- Machine Learning projects coming soon...
-
----
 
 ## Goals
 - Build Data Science and Machine Learning projects  
